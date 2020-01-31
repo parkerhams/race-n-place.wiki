@@ -12,7 +12,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 * I've worked on the RC Kart script to allow four players to control karts using the Wired Plugin.
  
 ## Justin
-![(https://drive.google.com/open?id=1wmNZQayfPUNS-dmC7Jyzyjz2Ld4VtIhd)]
+
 
 ## Cole
 
