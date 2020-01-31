@@ -15,6 +15,10 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 
 
 ## Cole
+* Worked on adding kart functionality with the Rewired input package
+* Established core game loop and core features for milestones
+* Started preliminary level mapping
+* Ideated with artists about potential trap designs
 
 
 ## Dan
