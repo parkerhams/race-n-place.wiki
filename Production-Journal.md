@@ -7,3 +7,19 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 * Created the Production Journal for everyone to keep track of their progress/goals/struggles/thoughts
 * Created Milestone 1 for week 5: Game Alpha
  
+## Justin
+
+
+## Cole
+
+
+## Dan
+
+
+## Amanda
+
+
+## Thorne
+
+
+## Issac
