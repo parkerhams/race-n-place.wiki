@@ -20,8 +20,8 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 ## Dan
 * Established color palettes
 * Additional character designs
-** - Scimitar horned oryx
-** - Common crested lizard
+..* Scimitar horned oryx
+..* Common crested lizard
 * Meet with Parker to talk about UI
 
 ## Amanda
