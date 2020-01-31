@@ -23,6 +23,8 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 
 ## Dan
 * Established color palettes
+![](https://66.media.tumblr.com/49fda1555b536e55505d65bd581a7ce2/729be269677caafb-35/s540x810/c57b4ca77db4643fc3b77bae48d3442cf46165cc.png)
+![](https://66.media.tumblr.com/1fffd09ed193362160f38b43618d32d1/729be269677caafb-b2/s540x810/778fa021d0ba62109070e16d9afea1a9f37131b5.png)
 * Additional character designs
   * Scimitar horned oryx
   * Common crested lizard
