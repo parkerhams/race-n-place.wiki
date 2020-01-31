@@ -20,7 +20,8 @@ Have done:
 * Established core game loop and core features for milestones
 * Started preliminary level mapping
 * Ideated with artists about potential trap designs
-Will be:
+
+Will do:
 * Continuing on driving control and feel (Top Priority!!!)
 * Making isometric sketches for track layouts (w/ Amanda)
 
