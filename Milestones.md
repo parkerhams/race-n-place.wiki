@@ -10,5 +10,3 @@
 * Three props for traps have basic models made and implemented.
 * Traps affect racing gameplay in a noticeable way: ex. wipes out car temporarily after hitting a mine, oil slick makes driving more slippery 
 * At least one playtesting session has taken place, with recorded feedback.
-### Individual Goals
-* Parker: > Documentation is recorded in GitHub and has been edited according to design tweaks. 
