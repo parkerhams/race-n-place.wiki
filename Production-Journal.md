@@ -44,10 +44,10 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 
 ## Thorne
 * Establish all characters designs and their respective colors.
-** Teal Blue
-** Green
-** Hot Pink = Rattlesnake
-** Purple
+  * Teal Blue
+  * Green
+  * Hot Pink = Rattlesnake
+  * Purple
 `Assets/Art/Rattlesnake1.JPG`
 
 ## Issac
