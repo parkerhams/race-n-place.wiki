@@ -48,7 +48,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
   * Green
   * Hot Pink = Rattlesnake
   * Purple
-`Assets/Art/Rattlesnake1.JPG`
+![](https://raw.githubusercontent.com/parkerhams/race-n-place/9f370f2bbaabbea604e63fb585aa6ffe52474ffd/Assets/Art/Rattlesnake1.JPG)
 
 ## Issac
 * Passed off horny toad concept to Thorne for design finalization
