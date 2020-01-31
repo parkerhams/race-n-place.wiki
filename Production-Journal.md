@@ -14,12 +14,32 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 
 
 ## Dan
-
+* Established color palettes
 
 ## Amanda
+* Map design
+** -Cole will be sketching some isometric designs for the tracks
+** -Refs to look at
+** -Waluigi double dash stadium track
+** -70% to 30% track to evi ratio
+* Track materials
+** Raised wooden road, boardwalk
+** Sculpted dirt roads
+* Possible envi 
+** Debri
+** Sand dunes
+** Some plant life 
 
 
 ## Thorne
+* Establish all characters designs and their respective colors.
+** Teal Blue
+** Green
+** Hot Pink = Rattlesnake
+** Purple
 
 
 ## Issac
+* Passed off horny toad concept to Thorne for design finalization
+* Going to help Amanda with finalization of map/track layouts/Enviro design
+* Rough size comparison, and establishment in maya
