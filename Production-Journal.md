@@ -13,7 +13,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
  
 ## Justin
 
-
+![](https://drive.google.com/open?id=1wmNZQayfPUNS-dmC7Jyzyjz2Ld4VtIhd)
 ## Cole
 
 
