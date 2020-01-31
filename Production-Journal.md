@@ -30,7 +30,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 
 ## Amanda
 * Map design
-** -Cole will be sketching some isometric designs for the tracks
+   *Cole will be sketching some isometric designs for the tracks
 ** -Refs to look at
 ** -Waluigi double dash stadium track
 ** -70% to 30% track to evi ratio
