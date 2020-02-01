@@ -35,7 +35,7 @@ Will do:
   * Common crested lizard
 * Meet with Parker to talk about UI
 
-###Goals for Next Week
+### Goals for Next Week
 * Finish Oryx and Collared Lizard designs
 * Finish preliminary UI designs
 
@@ -53,7 +53,7 @@ Will do:
   * Sand dunes
   * Some plant life 
 
-###Goals for Next Week
+### Goals for Next Week
 * Continue track layout planning
 * Placement of environment objects
 
@@ -65,7 +65,7 @@ Will do:
   * Purple
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/9f370f2bbaabbea604e63fb585aa6ffe52474ffd/Assets/Art/Rattlesnake1.JPG)
 
-###Goals for Next Week
+### Goals for Next Week
 * Have all characters 2D designs done, in collab with Dan
 
 ## Issac
@@ -77,5 +77,5 @@ Will do:
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/66a484aff164618dfbc34ed58a254adf4347043d/Assets/Art/sizeScale02.PNG)
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/66a484aff164618dfbc34ed58a254adf4347043d/Assets/Art/sizeScale03.PNG)
 
-###Goals for Next Week
+### Goals for Next Week
 * Finish base Dune Buggy model
