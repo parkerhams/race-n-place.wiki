@@ -61,6 +61,7 @@ Will do:
 * Passed off horny toad concept to Thorne for design finalization
 * Going to help Amanda with finalization of map/track layouts/Enviro design
 * Rough size comparison, and establishment in maya
+
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/66a484aff164618dfbc34ed58a254adf4347043d/Assets/Art/sizeScale01.PNG)
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/66a484aff164618dfbc34ed58a254adf4347043d/Assets/Art/sizeScale02.PNG)
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/66a484aff164618dfbc34ed58a254adf4347043d/Assets/Art/sizeScale03.PNG)
