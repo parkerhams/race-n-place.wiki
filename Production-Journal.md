@@ -40,6 +40,7 @@ Will do:
 * Finish preliminary UI designs
 
 ## Amanda
+* Pinterest Link: https://pin.it/acepdnal4lyyda
 * Map design
   * Cole will be sketching some isometric designs for the tracks
   * Refs to look at
