@@ -8,7 +8,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 * Created Milestone 1 for week 5: Game Alpha
 ### Goals for Next Week
 * Documentation - Pitch Doc, Design Doc, Art Refs - have been recorded and added to GitHub.
-* I've sat down with the lead programmer to go over the game's systems and figure out how I can help.
+* I've sat down with the lead programmer to go over the game's systems and determine which scripts I can work on while they make managers and edits to kart controllers.
 * I've worked on the RC Kart script to allow four players to control karts using the Wired Plugin.
  
 ## Justin
