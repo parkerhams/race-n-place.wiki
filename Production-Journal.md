@@ -108,5 +108,6 @@ Will do:
 
 ## Issac
 Last week I was able to make a partial base for the Dune Buggy model, which wasn't my entire goal, but is what I did definitely hoped for.
- 
+ ![](buggyWIP01.PNG)
+
 ### Goals for Next Week
