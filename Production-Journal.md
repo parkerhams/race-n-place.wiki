@@ -103,6 +103,7 @@ Will do:
 ### Goals for Next Week
 
 ## Thorne
+* Created Designs for all the playable characters (Rattlesnake, Horned Lizard, Fennec Fox, Oryx)
 
 ### Goals for Next Week
 
