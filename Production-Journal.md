@@ -107,5 +107,6 @@ Will do:
 ### Goals for Next Week
 
 ## Issac
-
+Last week I was able to make a partial base for the Dune Buggy model, which wasn't my entire goal, but is what I did definitely hoped for.
+ 
 ### Goals for Next Week
