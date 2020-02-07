@@ -60,10 +60,10 @@ Will do:
 
 ## Thorne
 * Establish all characters designs and their respective colors.
-  * Teal Blue
-  * Green
+  * Teal Blue = Oryx
+  * Green = Horned Lizard
   * Hot Pink = Rattlesnake
-  * Purple
+  * Purple = Fennec Fox
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/9f370f2bbaabbea604e63fb585aa6ffe52474ffd/Assets/Art/Rattlesnake1.JPG)
 
 ### Goals for Next Week
