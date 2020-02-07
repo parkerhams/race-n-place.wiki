@@ -95,6 +95,9 @@ Will do:
 ### Goals for Next Week
 
 ## Dan
+* Finished character concepts for Oryx and Jackrabbit Host
+![](https://66.media.tumblr.com/7bd7c7d141db3bd7b5f7642c5d42bec1/f5fa32d04da191d4-8e/s500x750/e2892d0233725eaec8d99d1e1c45af204294ddaf.jpg)
+![](https://66.media.tumblr.com/ccb585fcca76fa363113cd5112beb1ae/f5fa32d04da191d4-ec/s400x600/b6436c5be8614d420ce82de9de1284604f8b3b7e.jpg)
 
 ### Goals for Next Week
 
