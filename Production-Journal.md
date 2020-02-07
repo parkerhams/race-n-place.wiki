@@ -80,3 +80,32 @@ Will do:
 
 ### Goals for Next Week
 * Finish base Dune Buggy model
+
+# 2/7/20 
+## Parker
+
+### Goals for Next Week
+
+## Justin
+
+### Goals for Next Week
+
+## Cole
+
+### Goals for Next Week
+
+## Dan
+
+### Goals for Next Week
+
+## Amanda
+
+### Goals for Next Week
+
+## Thorne
+
+### Goals for Next Week
+
+## Issac
+
+### Goals for Next Week
