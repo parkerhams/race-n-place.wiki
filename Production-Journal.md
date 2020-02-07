@@ -108,6 +108,6 @@ Will do:
 
 ## Issac
 Last week I was able to make a partial base for the Dune Buggy model, which wasn't my entire goal, but is what I did definitely hoped for.
-![](buggyWIP01.PNG)
+![](https://raw.githubusercontent.com/parkerhams/race-n-place/1338def7fe0194cee3457776540dec9e85a08d99/buggyWIP01.PNG)
 
 ### Goals for Next Week
