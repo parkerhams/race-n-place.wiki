@@ -117,4 +117,7 @@ Will do:
 Last week I was able to make a partial base for the Dune Buggy model, which wasn't my entire goal, but is what I did definitely hoped for.
 ![](https://raw.githubusercontent.com/parkerhams/race-n-place/1338def7fe0194cee3457776540dec9e85a08d99/buggyWIP01.PNG)
 
+Over the course of our time working, I was able to complete the base buggy, and took some footage as I worked for marketing purposes. For specific characters, as they are developed, we will add some pieces to the buggies as needed. Will begin UV-ing next week, working towards texturing.
+
 ### Goals for Next Week
+UV Base buggy with intention to texture as able.
