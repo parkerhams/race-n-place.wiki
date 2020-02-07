@@ -104,7 +104,8 @@ Will do:
 
 ## Thorne
 * Created Designs for all the playable characters (Rattlesnake, Horned Lizard, Fennec Fox, Oryx)
-![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Char_FennecFox1.JPG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Char_FennecFox1.JPG?raw=true) ![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Char_HornedToad1.JPG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Char_Oryx1.JPG?raw=true) ![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Char_RattleSnake1.JPG?raw=true)
 
 ### Goals for Next Week
 
