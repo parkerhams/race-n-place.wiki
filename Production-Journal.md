@@ -91,7 +91,9 @@ Will do:
 ### Goals for Next Week
 
 ## Cole
-![](https://twitter.com/i/status/1225935360288546816)
+* Established basic narrative of the game's world with the artists
+* Discussed current iteration of the buggy model with Isaac (see entry)
+* Added suspension physics, first [without damping](https://twitter.com/_HoneyCMB/status/1225902793430589440?s=20), then [added damping](https://twitter.com/_HoneyCMB/status/1225935360288546816?s=20)
 
 ### Goals for Next Week
 
