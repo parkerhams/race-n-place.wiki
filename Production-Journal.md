@@ -91,6 +91,7 @@ Will do:
 ### Goals for Next Week
 
 ## Cole
+![](https://twitter.com/i/status/1225935360288546816)
 
 ### Goals for Next Week
 
