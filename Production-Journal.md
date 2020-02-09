@@ -83,8 +83,14 @@ Will do:
 
 # 2/7/20 
 ## Parker
+* Created a terrain to begin testing out level design
+* Worked with Cole and Justin on editing cursor behaviors and environment layout
+* Imported asset packages like DOTween to help us animate UI more easily
 
 ### Goals for Next Week
+* Work with Amanda to import Unity terrain brushes for more cohesive textures in the environment/level
+* Make sure cursor movement matches the terrain height so there is no clipping and players can see their cursor at all times
+* Begin working on a highlight shader to identify each player's cursor, placed traps, and cars
 
 ## Justin
 
