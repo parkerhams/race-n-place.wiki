@@ -111,7 +111,7 @@ Will do:
 ### Goals for Next Week
 
 ## Amanda
-
+*Made concept art for the environment design and color scheme. 
 ### Goals for Next Week
 
 ## Thorne
