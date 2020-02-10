@@ -1,5 +1,4 @@
-# Environment
-## 3D
+# Environment - 3D
 ### Track
 * Tire bumper walls mixed with Scrap Metal, Rocks, etc.
 * Indication arrows 
