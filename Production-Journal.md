@@ -12,7 +12,9 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 * I've worked on the RC Kart script to allow four players to control karts using the Wired Plugin.
  
 ## Justin
-
+* Created cursors that players can move around during place mode to select what items they want to buy and build on the track.
+* Each cursor uses the player's unique color and is transparent so that selected items can be seen in the center.
+* Shop items
 
 ## Cole
 Have done:
@@ -93,8 +95,10 @@ Will do:
 * Begin working on a highlight shader to identify each player's cursor, placed traps, and cars
 
 ## Justin
-
+* Implemented checkpoint system: as a player passes through checkpoints plotted around the race track, the game keeps track and only allows them to count as crossing the finish line if they've met all the required checkpoints. Includes a system for leniency so that not every single checkpoint is required.
+* If the player is going the wrong way (hitting checkpoints in wrong order), it's detected and the player can be informed.
 ### Goals for Next Week
+* Hook up race mode and place mode swaps to other systems
 
 ## Cole
 * Established basic narrative of the game's world with the artists
@@ -150,7 +154,8 @@ UV Base buggy with intention to texture as able.
 * Work with Justin to create AND implement the Spike Ball trap behavior. This should affect players in some way.
  
 ## Justin
-
+* Hooked up various systems together so that they communicate: each time the game switches between race and place mode, it triggers events to be able to inform other systems and let them take their desired actions.
+* Implemented timer to start counting down when a mode starts, and force switch to the next mode when it hits 0.
 
 ## Cole
 Have done:
