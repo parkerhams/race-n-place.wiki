@@ -166,10 +166,15 @@ Will do:
 
 ## Thorne
 * Created all of the portrait of the characters (Neutral Expression)
-
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Portrait_Fennec.PNG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Portrait_Lizard.PNG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Portrait_Oryx.PNG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Portrait_Snake.PNG?raw=true)
 
 ### Goals for Next Week
-* 
+* I would like to have the spike trap fully modeled and implemented into the game.
+* I would like to create a logo and promotional art for the game.
+* Punch Trap Modeling?
 
 ## Issac
 * 
