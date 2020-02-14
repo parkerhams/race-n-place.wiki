@@ -195,7 +195,12 @@ Will do:
 * Punch Trap Modeling?
 
 ## Issac
-* 
+* I wasn't able to work on what I should have last week. I need to catch up.
+* During the class time I was able to get assets to Cole so they could test the driving mechanics.
+* I also worked on finishing the 2nd iteration of the dune buggy. Here are pictures of it.
+
+
 
 ### Goals for Next Week
-* 
+* Finish modelling the additional character pieces for the buggies.
+* UV unwrap the base buggy.
