@@ -154,10 +154,15 @@ UV Base buggy with intention to texture as able.
 
 ## Cole
 Have done:
-* 
+* Switched from homebrew car physics to using unity's wheelcollider system
+* Completed [implementation of new suspension](https://twitter.com/_HoneyCMB/status/1228380006491004928?s=20)
+* Hooked up existing input architecture to new car physics implementation
 
 Will do:
-* 
+* Implement preliminary model into Unity with car physics
+* Fine-tune feel of driving with both controls and physics
+* Implement multiple cars driveable at once
+* Test and get feedback on car feel
 
 
 ## Dan
