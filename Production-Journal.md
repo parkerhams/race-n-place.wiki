@@ -139,7 +139,15 @@ UV Base buggy with intention to texture as able.
 
 # 2/14/20 Happy Valentines!!!
 ## Parker: 
-* 
+* Worked with Amanda and THonre to create a complete Asset List / Assign Tasks to the artists for the coming weeks, documented here in the Art Direction wiki page.
+* Edited the terrain textures with Amanda to avoid clear tiling
+* Worked on the UI Blockout
+* Created a 2-page vision doc with clear descriptions of game states and gameplay modes
+
+### Goals for Next Week
+* Finish Jumbotron UI block out -- give clear measurements in meters to Art Team
+* Sculpt a playable first pass on the level based on Cole's designs and with Amanda's textures 
+* Work with Justin to create AND implement the Spike Ball trap behavior. This should affect players in some way.
  
 ## Justin
 
