@@ -136,3 +136,42 @@ In order to try to make a more cohesive style/more stylized buggy, will begin wo
 ### Goals for Next Week
 Finish 2nd iteration buggy
 UV Base buggy with intention to texture as able.
+
+# 2/14/20 Happy Valentines!!!
+## Parker: 
+* 
+ 
+## Justin
+
+
+## Cole
+Have done:
+* 
+
+Will do:
+* 
+
+
+## Dan
+* 
+
+### Goals for Next Week
+* 
+
+## Amanda
+* 
+
+### Goals for Next Week
+* 
+
+## Thorne
+* 
+
+### Goals for Next Week
+* 
+
+## Issac
+* 
+
+### Goals for Next Week
+* 
