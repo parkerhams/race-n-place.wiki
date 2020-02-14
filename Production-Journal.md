@@ -165,7 +165,8 @@ Will do:
 * 
 
 ## Thorne
-* 
+* Created all of the portrait of the characters (Neutral Expression)
+
 
 ### Goals for Next Week
 * 
