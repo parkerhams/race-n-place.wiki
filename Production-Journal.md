@@ -14,7 +14,7 @@ This week for "Race 'N Place" (working title), we solidified the game's design a
 ## Justin
 * Created cursors that players can move around during place mode to select what items they want to buy and build on the track.
 * Each cursor uses the player's unique color and is transparent so that selected items can be seen in the center.
-* Shop items
+* Shop items can be purchased and placed by player cursors.
 
 ## Cole
 Have done:
