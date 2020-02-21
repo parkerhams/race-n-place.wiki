@@ -171,12 +171,10 @@ Will do:
 
 
 ## Dan
-* I had influenza this week so I didn't get much done
-* Made initial font selections
-![](https://66.media.tumblr.com/782ccad41e44e13dfad32b6a7ccf9989/45e71bae15dface3-b0/s500x750/ecfb3496e76197d8a8c6d785884c15ba0d18329b.jpg)
+* 
 
 ### Goals for Next Week
-* Make placeholder jumbotron images
+* 
 
 ## Amanda
 * 
@@ -221,13 +219,9 @@ Will do:
 
 
 ## Dan
-* Made placeholder jumbotron screens for each character
-![](https://66.media.tumblr.com/b8c700c9662463df35228536a918f75b/a8b0ab8038162a28-8f/s540x810/2e4659f0cd2f00105dce4680ef06b3d39d6d0cba.jpg)
-* Modeled flagpole for the banners 
-![](https://66.media.tumblr.com/8346a54fc1f74d35334dad4a97fc4c19/a8b0ab8038162a28-75/s500x750/c51380ed77852fb1724e2d344ec768fa102df13b.jpg)
+* 
 ### Goals for Next Week
-* Model 3D scrap icon for the racetrack
-* Create 2D scrap icon to be on the jumbotrons
+* 
 
 ## Amanda
 * 
@@ -236,20 +230,15 @@ Will do:
 * 
 
 ## Thorne
-* Created The Logo for the Race and Place. Went through a couple iterations, however, it fell on a design that used scrap metal for the back drop of the lettering. We wanted to use a grungy and scratchy font for the title, as it fits with the style of the game.
-![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/WreckRallyLogo.png?raw=true)
-
-* Created the cactus bomb spike trap model, unwrapped and textured it. It has since been implemented into the game.
-![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/CactusBomb.JPG?raw=true)
-![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/CactusBombExploded.JPG?raw=true)
+* 
 
 ### Goals for Next Week
-* I would like to have completed work on my personal project for my portfolio. I would like to have the base mesh completed. (8 hours)
-* I will created a tire model for set decoration, and the start/finish line model. (8 hours) 
+* 
 
 ## Issac
 * Helped handle sizing issues with the buggy in engine
-* 
+* Finished UV'ing base chassis
+* Finished one texture set for the chassis
 
 ### Goals for Next Week
 * 
