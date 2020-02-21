@@ -239,6 +239,7 @@ Will do:
 * Helped handle sizing issues with the buggy in engine
 * Finished UV'ing base chassis
 * Finished one texture set for the chassis
+* UV'd the wheels
 
 ### Goals for Next Week
 * 
