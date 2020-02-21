@@ -202,3 +202,42 @@ Will do:
 ### Goals for Next Week
 * Finish modelling the additional character pieces for the buggies.
 * UV unwrap the base buggy.
+
+# 2/21/20 
+## Parker: Design, Documentation
+
+ 
+## Justin
+* 
+
+## Cole
+Have done:
+* 
+
+Will do:
+* 
+
+
+## Dan
+* 
+### Goals for Next Week
+* 
+
+## Amanda
+* 
+
+### Goals for Next Week
+* 
+
+## Thorne
+* 
+
+### Goals for Next Week
+* 
+
+## Issac
+* Helped handle sizing issues with the buggy in engine
+* 
+
+### Goals for Next Week
+* 
