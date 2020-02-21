@@ -240,6 +240,7 @@ Will do:
 * Finished UV'ing base chassis
 * Finished one texture set for the chassis
 * UV'd the wheels
+* Wheel textures done
 
 ### Goals for Next Week
 * 
