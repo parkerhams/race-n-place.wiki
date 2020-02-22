@@ -241,6 +241,10 @@ Will do:
 * Finished one texture set for the chassis
 * UV'd the wheels
 * Wheel textures done
+* 3/4 antenna attachments done!
 
 ### Goals for Next Week
-* 
+* Finish the last antenna attachment model
+* Finish other character specific attachments
+* UV character attachment pieces
+* Finish other 3 texture sets for chassis
