@@ -224,10 +224,13 @@ Will do:
 * 
 
 ## Amanda
-* 
+* Created main Billboard for the map. Added some small details like nails into it. 
+* Worked on muddy substance designer texture for the track
+* Helped Issac with texturing the buggy model 
 
 ### Goals for Next Week
-* 
+* Finish mud track Texture
+* Finish BillBoard and texture it
 
 ## Thorne
 * Created The Logo for the Race and Place. Went through a couple iterations, however, it fell on a design that used scrap metal for the back drop of the lettering. We wanted to use a grungy and scratchy font for the title, as it fits with the style of the game.
