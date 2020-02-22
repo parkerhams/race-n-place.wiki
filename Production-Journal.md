@@ -230,7 +230,7 @@ Will do:
 * 
 
 ## Thorne
-* * Created The Logo for the Race and Place. Went through a couple iterations, however, it fell on a design that used scrap metal for the back drop of the lettering. We wanted to use a grungy and scratchy font for the title, as it fits with the style of the game.
+* Created The Logo for the Race and Place. Went through a couple iterations, however, it fell on a design that used scrap metal for the back drop of the lettering. We wanted to use a grungy and scratchy font for the title, as it fits with the style of the game.
 ![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/WreckRallyLogo.png?raw=true)
 * Created the cactus bomb spike trap model, unwrapped and textured it. It has since been implemented into the game.
 ![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/CactusBomb.JPG?raw=true)
