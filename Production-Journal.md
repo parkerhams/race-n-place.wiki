@@ -256,3 +256,46 @@ Will do:
 * Finish other character specific attachments
 * UV character attachment pieces
 * Finish other 3 texture sets for chassis
+
+# 2/28/20 
+## Parker
+*
+
+###Goals for Next Week
+* 
+ 
+## Justin
+* 
+
+## Cole
+Have done:
+* 
+
+Will do:
+* 
+
+
+## Dan
+* 
+
+### Goals for Next Week
+* 
+
+## Amanda
+*  
+
+### Goals for Next Week
+* 
+
+## Thorne
+* 
+
+### Goals for Next Week
+* 
+
+## Issac
+* Finished the three texture sets for the buggies
+* Switched goals in order to help be on track for milestone #1
+
+### Goals for Next Week
+
