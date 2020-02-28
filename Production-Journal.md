@@ -296,6 +296,7 @@ Will do:
 ## Issac
 * Finished the three texture sets for the buggies
 * Switched goals in order to help be on track for milestone #1
+* Finished modelling and texturing the placed oil slick trap
 
 ### Goals for Next Week
 
