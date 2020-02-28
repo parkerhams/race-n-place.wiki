@@ -311,6 +311,10 @@ Will do:
 * Finished the three texture sets for the buggies
 * Switched goals in order to help be on track for milestone #1
 * Finished modelling and texturing the placed oil slick trap
+* Made a junked buggy guts model
+* Working on junked buggy texture
 
 ### Goals for Next Week
-
+* Finish junked buggy texture
+* finish modelling and texturing another 1 or 2 environment piece
+* texture scrap model
