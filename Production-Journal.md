@@ -292,10 +292,20 @@ Will do:
 * 
 
 ## Thorne
-* 
+* I have created a few scenery objects that have since been implemented into the game.
+* I made and textured the following models
+* * Tire
+* * Saguaro Cactus
+* * Starting Line
+* * Chain Link Fence
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Tire.JPG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Scenery%20Cactus%201.JPG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Starting%20Line.JPG?raw=true)
+![](https://github.com/parkerhams/race-n-place/blob/master/Assets/Art/Chain%20Link%20Fence.JPG?raw=true)
 
 ### Goals for Next Week
-* 
+* Work on more scenery objects for the scene (Scrap items, barrels) 
+* Continue working on my personal project
 
 ## Issac
 * Finished the three texture sets for the buggies
