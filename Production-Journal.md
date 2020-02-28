@@ -271,9 +271,12 @@ Will do:
 ## Cole
 Have done:
 * Added anti-roll suspension to Buggy vehicles (Greatly improved driving feel)
+  * We feel confident enough in this iteration of player control to call it done for now. We're definitely going to be adjusting the feel of driving throughout the rest of the process but at this point it feels good enough to shift priority.
+* Check out a loop around the track [here](https://twitter.com/_HoneyCMB/status/1233526811079913480?s=20)
 
 Will do:
-* 
+* Starting on more and new track designs. Ideally there will be two to three primary, but my focus right now will be on a single track for Milestone 1
+  * Simple features are a no-intersections donut ring with one obvious shortcut and at least one gentle ramp.
 
 
 ## Dan
