@@ -212,10 +212,11 @@ Will do:
 
 ## Cole
 Have done:
-* 
+* Continued adjusting wheel friction values for feel
+* Got sick :(
 
 Will do:
-* 
+* Focus hard on buggy drive feel. This is top priority for minimum playable game.
 
 
 ## Dan
@@ -269,7 +270,7 @@ Will do:
 
 ## Cole
 Have done:
-* 
+* Added anti-roll suspension to Buggy vehicles (Greatly improved driving feel)
 
 Will do:
 * 
